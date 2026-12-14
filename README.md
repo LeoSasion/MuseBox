@@ -163,4 +163,4 @@ Skill 使用通用 Agent Skills 结构：每个 Skill 目录至少包含带 YAML
 
 ## License
 
-当前仓库尚未声明许可证。除非仓库另行添加 LICENSE 文件，请勿假定内容已授予特定开源再分发权限。
+MuseBox 采用 [MIT 许可证](LICENSE)，允许使用、修改、分发和商用。分发软件副本或实质性部分时，请保留版权声明和许可声明。
